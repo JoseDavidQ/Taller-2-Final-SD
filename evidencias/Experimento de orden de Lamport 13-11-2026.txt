@@ -1,0 +1,15 @@
+=== Experimento de Lamport 2026-11-13T16:52:59+00:00 (modo vm) ===
+2026-11-13T16:52:59.601Z [experimento-lamport] dos agentes (nodo 101 y 102) publican 10 eventos cada uno, a la vez
+2026-11-13T16:52:59.834Z [experimento-lamport] publicados 20 eventos en 0.23s; esperando al coordinador...
+
+ORDEN DE PUBLICACIÓN (Lamport:nodo):
+  3:102 3:101 5:102 6:101 7:102 9:101 10:102 12:101 15:101 11:102 16:101 13:102 16:102 17:101 18:102 20:101 19:102 21:102 23:101 24:101
+
+ORDEN DE PROCESAMIENTO DEL COORDINADOR (Lamport:nodo):
+  3:101 3:102 5:102 6:101 7:102 9:101 10:102 11:102 12:101 13:102 15:101 16:101 16:102 17:101 18:102 19:102 20:101 21:102 23:101 24:101
+
+ORDEN ESPERADO, por (Lamport, nodo):
+  3:101 3:102 5:102 6:101 7:102 9:101 10:102 11:102 12:101 13:102 15:101 16:101 16:102 17:101 18:102 19:102 20:101 21:102 23:101 24:101
+
+RESULTADO: CORRECTO, el coordinador procesó en orden (Lamport, nodo)
+eventos publicados: 20  procesados: 20  publicación distinta del orden final: True

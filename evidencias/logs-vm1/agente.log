@@ -1,0 +1,660 @@
+2026-11-13T16:35:40.002Z [agent1] agente listo: nodo=1 gRPC=100.108.57.51:50061 capacidad={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}
+2026-11-13T16:35:41.018Z [agent1] [cliente] ReportMetrics falló en 1 (UNAVAILABLE); intento 1/6, reintento en 0.6s hacia 2
+2026-11-13T16:35:41.040Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 1 en 0.6s
+2026-11-13T16:35:41.601Z [agent1] [cliente] ReportMetrics falló en 2 (UNAVAILABLE); intento 2/6, reintento en 1.1s hacia 3
+2026-11-13T16:35:41.617Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 2 en 0.8s
+2026-11-13T16:35:42.457Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 3 en 2.1s
+2026-11-13T16:35:42.668Z [agent1] [cliente] ReportMetrics falló en 3 (UNAVAILABLE); intento 3/6, reintento en 2.1s hacia 1
+2026-11-13T16:35:44.635Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 4 en 4.4s
+2026-11-13T16:35:44.757Z [agent1] [cliente] ReportMetrics falló en 1 (UNAVAILABLE); intento 4/6, reintento en 4.0s hacia 2
+2026-11-13T16:35:48.728Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:35:48.732Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.5s
+2026-11-13T16:35:49.020Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 5 en 7.9s
+2026-11-13T16:35:49.256Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 1.1s
+2026-11-13T16:35:50.348Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 2.2s
+2026-11-13T16:35:52.588Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 4 en 4.1s
+2026-11-13T16:35:52.588Z [agent1] evento de métricas NO confirmado (broker caído); se reintentará en el próximo ciclo (lamport=5)
+2026-11-13T16:35:55.594Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:35:55.598Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.5s
+2026-11-13T16:35:56.118Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 1.0s
+2026-11-13T16:35:56.883Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 6 en 7.0s
+2026-11-13T16:35:57.095Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 1.6s
+2026-11-13T16:35:58.750Z [agent1] [agent1-pub] RECONECTADO al broker tras 3 intento(s)
+2026-11-13T16:36:01.768Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:03.953Z [agent1] [agent1-noti] RECONECTADO al broker tras 6 intento(s)
+2026-11-13T16:36:04.779Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:07.791Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:10.807Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:13.818Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:16.830Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:19.842Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:22.856Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:25.869Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:28.884Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:31.898Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:34.911Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:37.924Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:40.937Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:43.948Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:46.961Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:49.975Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:52.990Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:56.005Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:36:59.022Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:37:00.403Z [agent1] NOTIFICACIÓN de asignación: saga=33882def estado=COMPLETADA origen=agent3 (asignación confirmada) lamport=308
+2026-11-13T16:37:00.403Z [agent1] [agent1-noti] PROCESADO cola=agent.agent1.notify lamport=308 nodo=2 tipo=allocation.result msg_id=dbeb1831
+2026-11-13T16:37:02.036Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:37:05.056Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:37:08.070Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:37:11.083Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:37:12.000Z [agent1] NOTIFICACIÓN de asignación: saga=f6b9c6dd estado=COMPLETADA origen=agent2 (asignación confirmada) lamport=375
+2026-11-13T16:37:12.001Z [agent1] [agent1-noti] PROCESADO cola=agent.agent1.notify lamport=375 nodo=2 tipo=allocation.result msg_id=69765e59
+2026-11-13T16:37:13.586Z [agent1] NOTIFICACIÓN de asignación: saga=7512c5cd estado=COMPENSADA origen=agent2 (paso 2 falló: fallo inyectado en el paso 2) lamport=388
+2026-11-13T16:37:13.587Z [agent1] [agent1-noti] PROCESADO cola=agent.agent1.notify lamport=388 nodo=2 tipo=allocation.result msg_id=e64c19d5
+2026-11-13T16:37:14.101Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:37:17.117Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:37:20.132Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:37:23.148Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:37:26.164Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:37:29.179Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:37:32.196Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:37:34.691Z [agent1] [agent1-noti] conexión con el broker perdida (ConnectionClosedByBroker); reconectando
+2026-11-13T16:37:34.695Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 1 en 0.6s
+2026-11-13T16:37:35.212Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:37:35.215Z [agent1] [agent1-pub] publicación SIN confirmar (StreamLostError); reintento en 0.3s (msg_id=d6cde12f)
+2026-11-13T16:37:35.253Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 2 en 0.9s
+2026-11-13T16:37:35.496Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.5s
+2026-11-13T16:37:36.021Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 1.2s
+2026-11-13T16:37:36.116Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 3 en 1.8s
+2026-11-13T16:37:37.215Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 1.8s
+2026-11-13T16:37:37.882Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 4 en 3.4s
+2026-11-13T16:37:38.978Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 4 en 3.9s
+2026-11-13T16:37:38.978Z [agent1] evento de métricas NO confirmado (broker caído); se reintentará en el próximo ciclo (lamport=511)
+2026-11-13T16:37:41.332Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 5 en 8.0s
+2026-11-13T16:37:41.988Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:37:41.992Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.4s
+2026-11-13T16:37:42.424Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 0.9s
+2026-11-13T16:37:43.288Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 1.6s
+2026-11-13T16:37:44.899Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 4 en 4.4s
+2026-11-13T16:37:44.899Z [agent1] evento de métricas NO confirmado (broker caído); se reintentará en el próximo ciclo (lamport=516)
+2026-11-13T16:37:47.910Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:37:47.914Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.6s
+2026-11-13T16:37:48.485Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 0.9s
+2026-11-13T16:37:49.320Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 6 en 7.3s
+2026-11-13T16:37:49.415Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 1.8s
+2026-11-13T16:37:51.188Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 4 en 4.1s
+2026-11-13T16:37:51.188Z [agent1] evento de métricas NO confirmado (broker caído); se reintentará en el próximo ciclo (lamport=522)
+2026-11-13T16:37:54.199Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:37:54.204Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.6s
+2026-11-13T16:37:54.800Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 0.8s
+2026-11-13T16:37:55.652Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 2.1s
+2026-11-13T16:37:56.658Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 7 en 8.3s
+2026-11-13T16:37:57.761Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 4 en 4.3s
+2026-11-13T16:37:57.761Z [agent1] evento de métricas NO confirmado (broker caído); se reintentará en el próximo ciclo (lamport=528)
+2026-11-13T16:38:00.770Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:38:00.775Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.5s
+2026-11-13T16:38:01.256Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 1.0s
+2026-11-13T16:38:02.291Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 2.0s
+2026-11-13T16:38:04.287Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 4 en 3.7s
+2026-11-13T16:38:04.287Z [agent1] evento de métricas NO confirmado (broker caído); se reintentará en el próximo ciclo (lamport=534)
+2026-11-13T16:38:05.005Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 8 en 6.6s
+2026-11-13T16:38:07.296Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:38:07.300Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.6s
+2026-11-13T16:38:07.866Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 0.9s
+2026-11-13T16:38:08.751Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 2.1s
+2026-11-13T16:38:10.867Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 4 en 4.7s
+2026-11-13T16:38:10.867Z [agent1] evento de métricas NO confirmado (broker caído); se reintentará en el próximo ciclo (lamport=540)
+2026-11-13T16:38:11.640Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 9 en 7.5s
+2026-11-13T16:38:13.877Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:38:16.925Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:38:19.176Z [agent1] [agent1-noti] RECONECTADO al broker tras 9 intento(s)
+2026-11-13T16:38:19.939Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:38:22.959Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:38:25.974Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:38:28.992Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:38:32.008Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:38:35.026Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:38:38.050Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:38:41.065Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:38:44.083Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:38:46.441Z [agent1] [agent1-noti] conexión con el broker perdida (ConnectionClosedByBroker); reconectando
+2026-11-13T16:38:46.445Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 1 en 0.5s
+2026-11-13T16:38:46.921Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 2 en 0.9s
+2026-11-13T16:38:47.099Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:38:47.102Z [agent1] [agent1-pub] publicación SIN confirmar (StreamLostError); reintento en 0.4s (msg_id=775e38fb)
+2026-11-13T16:38:47.460Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.4s
+2026-11-13T16:38:47.846Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 3 en 1.7s
+2026-11-13T16:38:47.883Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 1.2s
+2026-11-13T16:38:49.062Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 2.3s
+2026-11-13T16:38:49.592Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 4 en 3.3s
+2026-11-13T16:38:51.337Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 4 en 3.6s
+2026-11-13T16:38:51.337Z [agent1] evento de métricas NO confirmado (broker caído); se reintentará en el próximo ciclo (lamport=705)
+2026-11-13T16:38:52.395Z [agent1] [agent1] PASO 1 reservar saga=e1718d6a -> OK (reservada)
+2026-11-13T16:38:52.402Z [agent1] [agent1] PASO 3 confirmar saga=e1718d6a -> OK (confirmada)
+2026-11-13T16:38:52.908Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 5 en 9.3s
+2026-11-13T16:38:54.349Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 4032, 'bw_mbps': 99}, asignaciones vigentes=1
+2026-11-13T16:38:54.354Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.4s
+2026-11-13T16:38:54.780Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 1.0s
+2026-11-13T16:38:55.820Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 2.0s
+2026-11-13T16:38:56.120Z [agent1] [agent1] COMPENSACIÓN paso 1: liberar saga=e1718d6a (liberada)
+2026-11-13T16:38:56.129Z [agent1] [agent1] COMPENSACIÓN paso 1: liberar saga=e1718d6a (no existía (idempotente))
+2026-11-13T16:38:57.872Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 4 en 4.0s
+2026-11-13T16:38:57.872Z [agent1] evento de métricas NO confirmado (broker caído); se reintentará en el próximo ciclo (lamport=721)
+2026-11-13T16:39:00.883Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:39:00.886Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.5s
+2026-11-13T16:39:01.420Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 1.0s
+2026-11-13T16:39:02.183Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 6 en 8.2s
+2026-11-13T16:39:02.407Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 1.7s
+2026-11-13T16:39:04.079Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 4 en 3.8s
+2026-11-13T16:39:04.079Z [agent1] evento de métricas NO confirmado (broker caído); se reintentará en el próximo ciclo (lamport=739)
+2026-11-13T16:39:07.088Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:39:10.134Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:39:10.435Z [agent1] [agent1-noti] RECONECTADO al broker tras 6 intento(s)
+2026-11-13T16:39:13.148Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:39:16.164Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:39:19.180Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:39:22.195Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:39:25.211Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:39:28.228Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:39:31.245Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:39:34.264Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:39:37.280Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:39:40.297Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:39:43.315Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:39:46.335Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:39:49.358Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:39:52.378Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:39:55.395Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:39:58.412Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:01.431Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:04.449Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:07.465Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:10.484Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:13.501Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:16.518Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:19.535Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:22.555Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:25.571Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:28.588Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:31.607Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:34.624Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:37.641Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:40.660Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:43.678Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:46.699Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:49.716Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:52.734Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:55.752Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:40:58.772Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:01.790Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:04.809Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:07.829Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:10.849Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:13.869Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:16.887Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:19.907Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:22.923Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:25.941Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:28.960Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:31.978Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:34.996Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:38.015Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:41.036Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:44.056Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:47.077Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:50.099Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:53.118Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:56.139Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:41:59.158Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:02.176Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:05.199Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:08.218Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:11.237Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:14.256Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:17.273Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:20.292Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:23.311Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:26.329Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:29.349Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:32.369Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:35.387Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:38.408Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:41.427Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:44.444Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:47.463Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:50.481Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:53.503Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:56.526Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:42:59.546Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:02.567Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:05.588Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:08.612Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:11.632Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:14.675Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:17.701Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:20.720Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:23.742Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:26.761Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:29.782Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:32.803Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:35.824Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:38.846Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:41.865Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:44.887Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:47.907Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:50.927Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:53.948Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:56.969Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:43:59.991Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:03.012Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:06.034Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:09.055Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:12.075Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:15.098Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:18.118Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:21.140Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:24.163Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:27.189Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:30.215Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:33.240Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:36.262Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:39.283Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:42.304Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:45.326Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:48.349Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:51.372Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:54.397Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:44:57.421Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:00.444Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:03.467Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:06.493Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:09.517Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:12.542Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:15.565Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:18.588Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:21.612Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:24.635Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:27.657Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:30.679Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:33.702Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:36.726Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:39.749Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:42.776Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:45.800Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:48.827Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:51.850Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:54.874Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:45:57.899Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:00.925Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:03.951Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:06.977Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:09.000Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:13.023Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:16.047Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:19.070Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:22.103Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:25.124Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:28.149Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:31.176Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:34.200Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:37.227Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:40.257Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:43.280Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:46.304Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:49.328Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:52.368Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:55.400Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:46:58.424Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:01.449Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:04.478Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:07.505Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:10.532Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:13.561Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:16.590Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:19.615Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:22.645Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:25.672Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:28.703Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:31.734Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:34.763Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:37.796Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:40.823Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:43.851Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:46.887Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:49.917Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:52.942Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:55.971Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:47:59.006Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:02.035Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:05.071Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:08.105Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:11.144Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:14.173Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:17.200Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:20.228Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:23.260Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:26.290Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:29.322Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:32.347Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:35.379Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:38.410Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:41.446Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:44.482Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:47.518Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:50.555Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:53.587Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:56.613Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:48:59.645Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:02.681Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:05.719Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:08.754Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:11.786Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:14.825Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:17.868Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:20.905Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:23.936Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:26.975Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:30.006Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:33.049Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:36.075Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:39.110Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:42.139Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:45.166Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:48.195Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:51.228Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:54.268Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:49:57.297Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:00.344Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:03.381Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:06.430Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:09.463Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:12.494Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:15.529Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:18.559Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:21.603Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:24.632Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:27.665Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:30.706Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:33.738Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:36.785Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:39.814Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:42.854Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:45.884Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:48.927Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:51.963Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:54.993Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:50:58.030Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:51:01.064Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:51:04.105Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:51:07.144Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:51:10.174Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:51:13.204Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:51:16.235Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:51:19.286Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:51:22.318Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:51:25.364Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:51:28.397Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:51:31.431Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:51:34.465Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:51:37.506Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:51:40.556Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:51:43.588Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:51:46.620Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:51:49.659Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 4, 'mem_mb': 4096, 'bw_mbps': 100}, asignaciones vigentes=0
+2026-11-13T16:51:52.531Z [agent1] [agent1] PASO 1 reservar saga=d7e6e687 -> OK (reservada)
+2026-11-13T16:51:52.545Z [agent1] [agent1] PASO 3 confirmar saga=d7e6e687 -> OK (confirmada)
+2026-11-13T16:51:52.587Z [agent1] NOTIFICACIÓN de asignación: saga=d7e6e687 estado=COMPLETADA origen=agent1 (asignación confirmada) lamport=4700
+2026-11-13T16:51:52.588Z [agent1] [agent1-noti] PROCESADO cola=agent.agent1.notify lamport=4700 nodo=2 tipo=allocation.result msg_id=fc138467
+2026-11-13T16:51:52.690Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:51:55.722Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:51:58.756Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:01.791Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:04.825Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:07.863Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:10.891Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:13.926Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:16.960Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:18.070Z [agent1] NOTIFICACIÓN de asignación: saga=1861892b estado=COMPLETADA origen=agent2 (asignación confirmada) lamport=4832
+2026-11-13T16:52:18.071Z [agent1] [agent1-noti] PROCESADO cola=agent.agent1.notify lamport=4832 nodo=2 tipo=allocation.result msg_id=799be581
+2026-11-13T16:52:18.683Z [agent1] NOTIFICACIÓN de asignación: saga=defccfe2 estado=COMPENSADA origen=agent3 (paso 2 falló: fallo inyectado en el paso 2) lamport=4845
+2026-11-13T16:52:18.684Z [agent1] [agent1-noti] PROCESADO cola=agent.agent1.notify lamport=4845 nodo=2 tipo=allocation.result msg_id=9e22877a
+2026-11-13T16:52:19.994Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:23.039Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:26.084Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:29.125Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:32.163Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:35.195Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:38.226Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:41.257Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:44.303Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:47.338Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:50.395Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:53.441Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:56.471Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:52:59.510Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:53:02.555Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:53:05.588Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:53:08.639Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:53:11.675Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:53:14.719Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:53:17.752Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:53:20.789Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:53:23.839Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:53:26.872Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:53:29.905Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:53:32.959Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:53:35.997Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:53:36.413Z [agent1] [agent1-noti] conexión con el broker perdida (ConnectionClosedByBroker); reconectando
+2026-11-13T16:53:36.420Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 1 en 0.4s
+2026-11-13T16:53:36.851Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 2 en 1.0s
+2026-11-13T16:53:37.871Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 3 en 2.2s
+2026-11-13T16:53:39.034Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:53:39.037Z [agent1] [agent1-pub] publicación SIN confirmar (StreamLostError); reintento en 0.3s (msg_id=536c6390)
+2026-11-13T16:53:39.386Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.4s
+2026-11-13T16:53:39.811Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 1.1s
+2026-11-13T16:53:40.117Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 4 en 4.4s
+2026-11-13T16:53:40.902Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 1.9s
+2026-11-13T16:53:42.775Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 4 en 4.3s
+2026-11-13T16:53:42.775Z [agent1] evento de métricas NO confirmado (broker caído); se reintentará en el próximo ciclo (lamport=5228)
+2026-11-13T16:53:44.509Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 5 en 6.6s
+2026-11-13T16:53:45.800Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:53:45.805Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.6s
+2026-11-13T16:53:46.399Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 1.1s
+2026-11-13T16:53:47.549Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 1.7s
+2026-11-13T16:53:49.221Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 4 en 3.3s
+2026-11-13T16:53:49.221Z [agent1] evento de métricas NO confirmado (broker caído); se reintentará en el próximo ciclo (lamport=5234)
+2026-11-13T16:53:51.075Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 6 en 9.3s
+2026-11-13T16:53:52.245Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:53:52.249Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.6s
+2026-11-13T16:53:52.810Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 0.8s
+2026-11-13T16:53:53.657Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 2.3s
+2026-11-13T16:53:55.960Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 4 en 3.9s
+2026-11-13T16:53:55.960Z [agent1] evento de métricas NO confirmado (broker caído); se reintentará en el próximo ciclo (lamport=5240)
+2026-11-13T16:53:58.984Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:53:58.987Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.5s
+2026-11-13T16:53:59.467Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 1.2s
+2026-11-13T16:54:00.355Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 7 en 8.9s
+2026-11-13T16:54:00.666Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 1.9s
+2026-11-13T16:54:02.589Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 4 en 3.2s
+2026-11-13T16:54:02.589Z [agent1] evento de métricas NO confirmado (broker caído); se reintentará en el próximo ciclo (lamport=5246)
+2026-11-13T16:54:05.622Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:54:05.627Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.6s
+2026-11-13T16:54:06.223Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 1.0s
+2026-11-13T16:54:07.224Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 2.1s
+2026-11-13T16:54:09.238Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 8 en 8.1s
+2026-11-13T16:54:09.309Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 4 en 3.5s
+2026-11-13T16:54:09.309Z [agent1] evento de métricas NO confirmado (broker caído); se reintentará en el próximo ciclo (lamport=5252)
+2026-11-13T16:54:12.334Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:54:12.337Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.5s
+2026-11-13T16:54:12.822Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 1.0s
+2026-11-13T16:54:13.868Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 1.8s
+2026-11-13T16:54:15.665Z [agent1] [agent1-pub] RECONECTADO al broker tras 3 intento(s)
+2026-11-13T16:54:17.417Z [agent1] [agent1-noti] RECONECTADO al broker tras 8 intento(s)
+2026-11-13T16:54:18.699Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:54:21.732Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:54:24.766Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:54:27.803Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:54:30.840Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:54:33.885Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:54:36.925Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:54:39.962Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:54:42.999Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:54:46.063Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:54:48.778Z [agent1] [agent1-noti] conexión con el broker perdida (ConnectionClosedByBroker); reconectando
+2026-11-13T16:54:48.783Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 1 en 0.6s
+2026-11-13T16:54:49.105Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:54:49.107Z [agent1] [agent1-pub] publicación SIN confirmar (StreamLostError); reintento en 0.3s (msg_id=d66f525f)
+2026-11-13T16:54:49.383Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 2 en 1.1s
+2026-11-13T16:54:49.384Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.5s
+2026-11-13T16:54:49.920Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 0.9s
+2026-11-13T16:54:50.531Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 3 en 1.6s
+2026-11-13T16:54:50.839Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 1.8s
+2026-11-13T16:54:52.150Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 4 en 4.2s
+2026-11-13T16:54:52.609Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 4 en 3.8s
+2026-11-13T16:54:52.610Z [agent1] evento de métricas NO confirmado (broker caído); se reintentará en el próximo ciclo (lamport=5410)
+2026-11-13T16:54:55.648Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:54:55.652Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.5s
+2026-11-13T16:54:56.122Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 1.0s
+2026-11-13T16:54:56.380Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 5 en 7.4s
+2026-11-13T16:54:57.125Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 1.8s
+2026-11-13T16:54:58.914Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 4 en 3.4s
+2026-11-13T16:54:58.915Z [agent1] evento de métricas NO confirmado (broker caído); se reintentará en el próximo ciclo (lamport=5416)
+2026-11-13T16:55:01.951Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:55:01.957Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.4s
+2026-11-13T16:55:02.406Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 1.0s
+2026-11-13T16:55:03.453Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 3 en 2.2s
+2026-11-13T16:55:03.747Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 6 en 7.1s
+2026-11-13T16:55:05.622Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 4 en 4.6s
+2026-11-13T16:55:05.623Z [agent1] evento de métricas NO confirmado (broker caído); se reintentará en el próximo ciclo (lamport=5444)
+2026-11-13T16:55:08.650Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:55:08.653Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.6s
+2026-11-13T16:55:09.209Z [agent1] [agent1-pub] broker no disponible (AMQPConnectionError); reintento 2 en 1.1s
+2026-11-13T16:55:10.321Z [agent1] [agent1-pub] RECONECTADO al broker tras 2 intento(s)
+2026-11-13T16:55:10.931Z [agent1] [agent1-noti] RECONECTADO al broker tras 6 intento(s)
+2026-11-13T16:55:13.367Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:55:16.404Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:55:19.454Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:55:22.497Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:55:25.531Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:55:28.585Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:55:31.627Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:55:34.660Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:55:37.694Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:55:40.726Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:55:43.771Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:55:46.808Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:55:49.847Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:55:52.887Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:55:55.936Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:55:58.985Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:02.026Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:05.065Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:08.100Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:11.139Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:14.174Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:17.208Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:20.245Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:23.282Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:26.327Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:29.363Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:32.397Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:35.443Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:38.479Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:41.514Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:44.550Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:47.600Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:50.638Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:53.674Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:56.704Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:56:59.739Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:02.772Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:05.809Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:08.851Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:11.895Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:14.934Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:17.986Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:21.019Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:24.069Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:27.107Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:30.152Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:33.206Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:36.240Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:39.286Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:42.319Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:45.361Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:48.395Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:51.430Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:54.474Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:57:57.523Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:00.571Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:03.607Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:06.648Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:09.682Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:12.723Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:15.762Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:18.797Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:21.838Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:24.878Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:27.922Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:30.966Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:34.008Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:37.043Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:40.077Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:43.113Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:46.152Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:49.196Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:52.235Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:55.272Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:58:58.314Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:01.355Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:04.412Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:07.458Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:10.499Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:13.540Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:16.579Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:19.616Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:22.664Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:25.701Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:28.740Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:31.776Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:34.819Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:37.865Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:40.909Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:43.945Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:46.980Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:50.021Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:53.082Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:56.134Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T16:59:59.175Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:02.226Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:05.266Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:08.324Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:11.371Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:14.419Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:17.467Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:20.509Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:23.567Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:26.603Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:29.641Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:32.684Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:35.734Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:38.780Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:41.823Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:44.878Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:47.930Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:50.969Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:54.023Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:00:57.077Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:01:00.131Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:01:03.178Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:01:06.223Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:01:09.293Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:01:12.333Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:01:15.381Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:01:18.423Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:01:21.483Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:01:24.545Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:01:27.591Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:01:30.637Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:01:33.687Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1
+2026-11-13T17:01:36.740Z [agent1] métricas gRPC confirmadas por coordinador 2 (término 1), libres={'cpu': 3, 'mem_mb': 3840, 'bw_mbps': 90}, asignaciones vigentes=1

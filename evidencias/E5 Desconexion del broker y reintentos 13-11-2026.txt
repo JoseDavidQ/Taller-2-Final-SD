@@ -1,0 +1,84 @@
+=== E5 2026-11-13T16:53:25+00:00 (modo vm) ===
+--- 0) antes: los agentes publican métricas y el coordinador las procesa con confirmación
+2026-11-13T16:53:33.468Z [coord2] [coord2-metrics] PROCESADO cola=metrics lamport=5208 nodo=1 tipo=metrics.sample msg_id=00e58dbf
+2026-11-13T16:53:34.523Z [coord2] [coord2-metrics] PROCESADO cola=metrics lamport=5214 nodo=3 tipo=metrics.sample msg_id=ae55df77
+2026-11-13T16:53:34.526Z [coord2] [coord2-metrics] PROCESADO cola=metrics lamport=5216 nodo=2 tipo=metrics.sample msg_id=ae22ecc3
+
+--- 1) se DETIENE el broker (RabbitMQ) durante 25 s
+ Container taller2-rabbitmq-1 Stopping 
+ Container taller2-rabbitmq-1 Stopped 
+
+--- 2) durante la caída: productores y consumidores reintentan con espera creciente
+2026-11-13T16:53:36.396Z [agent3] [agent3-noti] conexión con el broker perdida (ConnectionClosedByBroker); reconectando
+2026-11-13T16:53:36.398Z [coord2] [coord2-failover] conexión con el broker perdida (ConnectionClosedByBroker); reconectando
+2026-11-13T16:53:36.400Z [agent2] [agent2-noti] conexión con el broker perdida (ConnectionClosedByBroker); reconectando
+2026-11-13T16:53:36.401Z [coord2] [coord2-alloc] conexión con el broker perdida (ConnectionClosedByBroker); reconectando
+2026-11-13T16:53:36.401Z [coord2] [coord2-metrics] conexión con el broker perdida (ConnectionClosedByBroker); reconectando
+2026-11-13T16:53:36.403Z [agent3] [agent3-noti] broker no disponible (IncompatibleProtocolError); reintento 1 en 0.5s
+2026-11-13T16:53:36.407Z [coord2] [coord2-failover] broker no disponible (AMQPConnectionError); reintento 1 en 0.5s
+2026-11-13T16:53:36.408Z [agent2] [agent2-noti] broker no disponible (AMQPConnectionError); reintento 1 en 0.5s
+2026-11-13T16:53:36.411Z [coord2] [coord2-metrics] broker no disponible (AMQPConnectionError); reintento 1 en 0.5s
+2026-11-13T16:53:36.412Z [coord2] [coord2-alloc] broker no disponible (AMQPConnectionError); reintento 1 en 0.4s
+2026-11-13T16:53:36.413Z [agent1] [agent1-noti] conexión con el broker perdida (ConnectionClosedByBroker); reconectando
+2026-11-13T16:53:36.420Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 1 en 0.4s
+2026-11-13T16:53:36.671Z [agent3] [agent3-pub] publicación SIN confirmar (ConnectionClosedByBroker); reintento en 0.4s (msg_id=9111b2aa)
+2026-11-13T16:53:36.844Z [coord2] [coord2-alloc] broker no disponible (AMQPConnectionError); reintento 2 en 1.0s
+2026-11-13T16:53:36.851Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 2 en 1.0s
+2026-11-13T16:53:36.874Z [agent3] [agent3-noti] broker no disponible (IncompatibleProtocolError); reintento 2 en 0.8s
+2026-11-13T16:53:36.901Z [agent2] [agent2-noti] broker no disponible (AMQPConnectionError); reintento 2 en 1.2s
+2026-11-13T16:53:36.925Z [coord2] [coord2-metrics] broker no disponible (AMQPConnectionError); reintento 2 en 0.9s
+2026-11-13T16:53:36.944Z [coord2] [coord2-failover] broker no disponible (AMQPConnectionError); reintento 2 en 1.0s
+2026-11-13T16:53:37.031Z [agent3] [agent3-pub] broker no disponible (IncompatibleProtocolError); reintento 1 en 0.4s
+2026-11-13T16:53:37.049Z [agent2] [agent2-pub] publicación SIN confirmar (StreamLostError); reintento en 0.3s (msg_id=85188841)
+2026-11-13T16:53:37.351Z [agent2] [agent2-pub] broker no disponible (AMQPConnectionError); reintento 1 en 0.6s
+2026-11-13T16:53:37.462Z [agent3] [agent3-pub] broker no disponible (IncompatibleProtocolError); reintento 2 en 1.1s
+2026-11-13T16:53:37.723Z [agent3] [agent3-noti] broker no disponible (AMQPConnectionError); reintento 3 en 1.6s
+2026-11-13T16:53:37.817Z [coord2] [coord2-metrics] broker no disponible (AMQPConnectionError); reintento 3 en 1.6s
+2026-11-13T16:53:37.871Z [agent1] [agent1-noti] broker no disponible (AMQPConnectionError); reintento 3 en 2.2s
+2026-11-13T16:53:37.876Z [coord2] [coord2-alloc] broker no disponible (AMQPConnectionError); reintento 3 en 2.0s
+2026-11-13T16:53:37.925Z [agent2] [agent2-pub] broker no disponible (AMQPConnectionError); reintento 2 en 1.0s
+2026-11-13T16:53:37.944Z [coord2] [coord2-failover] broker no disponible (AMQPConnectionError); reintento 3 en 1.7s
+2026-11-13T16:53:38.084Z [agent2] [agent2-noti] broker no disponible (AMQPConnectionError); reintento 3 en 1.6s
+
+--- 3) se REINICIA el broker
+ Container taller2-rabbitmq-1 Starting 
+ Container taller2-rabbitmq-1 Started 
+
+--- 4) tras volver: reconexión y el flujo continúa
+2026-11-13T16:54:15.302Z [coord2] [coord2-metrics] RECONECTADO al broker tras 8 intento(s)
+2026-11-13T16:54:15.625Z [coord2] [coord2-failover] RECONECTADO al broker tras 8 intento(s)
+2026-11-13T16:54:15.665Z [agent1] [agent1-pub] RECONECTADO al broker tras 3 intento(s)
+2026-11-13T16:54:17.417Z [agent1] [agent1-noti] RECONECTADO al broker tras 8 intento(s)
+2026-11-13T16:54:17.695Z [agent3] [agent3-noti] RECONECTADO al broker tras 8 intento(s)
+2026-11-13T16:54:19.338Z [coord2] [coord2-alloc] RECONECTADO al broker tras 8 intento(s)
+2026-11-13T16:54:21.457Z [agent2] [agent2-noti] RECONECTADO al broker tras 9 intento(s)
+2026-11-13T16:54:43.501Z [coord2] [coord2-metrics] PROCESADO cola=metrics lamport=5382 nodo=1 tipo=metrics.sample msg_id=1e3e97b3
+2026-11-13T16:54:45.031Z [coord2] [coord2-metrics] PROCESADO cola=metrics lamport=5388 nodo=2 tipo=metrics.sample msg_id=036e4099
+2026-11-13T16:54:45.033Z [coord2] [coord2-metrics] PROCESADO cola=metrics lamport=5390 nodo=3 tipo=metrics.sample msg_id=dba2021b
+2026-11-13T16:54:46.565Z [coord2] [coord2-metrics] PROCESADO cola=metrics lamport=5396 nodo=1 tipo=metrics.sample msg_id=7502bf22
+
+--- 5) una Saga con el broker CAÍDO: la notificación no se confirma y la Saga se compensa
+ Container taller2-rabbitmq-1 Stopping 
+ Container taller2-rabbitmq-1 Stopped 
+2026-11-13T16:54:55.747Z [agent1-cli] solicitud de asignación id=ffa13875 recursos=(1 cpu, 64 MB, 1 Mbps) fallo_inyectado=0
+2026-11-13T16:54:55.757Z [agent1-cli] [cliente] coordinador 1 no es líder; paso al líder 2
+2026-11-13T16:55:00.761Z [agent1-cli] [cliente] RequestAllocation falló en 2 (DEADLINE_EXCEEDED); intento 2/6, reintento en 0.4s hacia 3
+2026-11-13T16:55:01.175Z [agent1-cli] [cliente] coordinador 3 no es líder; paso al líder 2
+2026-11-13T16:55:01.182Z [agent1-cli] RESPUESTA saga=ffa13875 estado=COMPENSADA origen=agent3 detalle=paso 3 falló: no se pudo notificar al agente (broker sin confirmar)
+2026-11-13T16:55:01.182Z [agent1-cli]    paso 1 reservar: COMPENSADO
+2026-11-13T16:55:01.182Z [agent1-cli]    paso 2 replicar: COMPENSADO
+2026-11-13T16:55:01.182Z [agent1-cli]    paso 3 confirmar y notificar: COMPENSADO
+ Container taller2-rabbitmq-1 Starting 
+ Container taller2-rabbitmq-1 Started 
+e1718d6a  COMPENSADA   agent1   COMPENSADO    COMPENSADO    COMPENSADO    paso 3 falló: no se pudo notificar al agente (broker sin confirmar)
+f6b9c6dd  COMPLETADA   agent2   OK            OK            OK            asignación completada
+ffa13875  COMPENSADA   agent3   COMPENSADO    COMPENSADO    COMPENSADO    paso 3 falló: no se pudo notificar al agente (broker sin confirmar)
+
+--- 6) idempotencia: el mismo mensaje publicado 3 veces se procesa 1 vez
+2026-11-13T16:55:33.539Z [experimento-duplicados] publicado msg_id=d971992d (envío 1/3)
+2026-11-13T16:55:33.546Z [experimento-duplicados] publicado msg_id=d971992d (envío 2/3)
+2026-11-13T16:55:33.552Z [experimento-duplicados] publicado msg_id=d971992d (envío 3/3)
+2026-11-13T16:55:37.568Z [experimento-duplicados] el coordinador procesó el mensaje 1 vez/veces (esperado: 1)
+RESULTADO: CORRECTO, idempotente
+2026-11-13T16:55:34.046Z [coord2] [coord2-metrics] DUPLICADO descartado cola=metrics msg_id=d971992d lamport=1 nodo=103
+2026-11-13T16:55:34.047Z [coord2] [coord2-metrics] DUPLICADO descartado cola=metrics msg_id=d971992d lamport=1 nodo=103

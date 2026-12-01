@@ -1,0 +1,27 @@
+=== Lista de avance mínimo 2026-11-13T16:50:37+00:00 (modo vm) ===
+-- VM 1 (100.108.57.51)
+SERVICE       STATUS
+agent         Up 14 minutes
+coordinator   Up 14 minutes
+redis         Up 14 minutes (healthy)
+-- VM 2 (100.67.78.91)
+SERVICE       STATUS
+agent         Up 15 minutes
+coordinator   Up 14 minutes
+redis         Up 15 minutes (healthy)
+-- VM 3 (100.98.213.46)
+SERVICE       STATUS
+agent         Up 14 minutes
+coordinator   Up 14 minutes
+rabbitmq      Up 11 minutes
+redis         Up 14 minutes (healthy)
+
+[x] Los cuatro componentes (agente, coordinador, broker, base de datos) corren en contenedores
+[x] Un agente reporta métricas al coordinador por la API definida (gRPC)
+[x] Los eventos pasan por el broker y se procesan con confirmación (ack tras procesar)
+[x] Una asignación completa se ejecuta de extremo a extremo (Saga COMPLETADA)
+[x] La base de datos replicada registra las asignaciones (leído en otro nodo)
+[x] La Saga tiene sus compensaciones definidas y probadas (COMPENSADA)
+[x] El repositorio se despliega con docker compose (docker-compose.yml y docker-compose.nodo.yml)
+
+Puntos pendientes: 0
