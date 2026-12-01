@@ -1,0 +1,93 @@
+// Contrato de la API síncrona del Taller 2 (entregable E2).
+// Dos servicios gRPC:
+//   Coordinator : lo expone el coordinador (el líder elegido en el Taller 1).
+//   AgentControl: lo expone cada agente; el coordinador lo usa en los pasos de la Saga.
+// Todas las llamadas llevan plazo (deadline) y marca de Lamport.
+syntax = "proto3";
+
+package taller2;
+
+message Resources {
+  int32 cpu = 1;       // núcleos
+  int32 mem_mb = 2;    // memoria en MB
+  int32 bw_mbps = 3;   // ancho de banda en Mbps
+}
+
+// ---------------------------------------------------------------- métricas
+message MetricsReport {
+  string agent_id = 1;        // p. ej. "agent1"
+  int32 node_id = 2;          // desempata el orden de Lamport
+  string agent_address = 3;   // host:puerto del AgentControl de este agente
+  Resources free = 4;         // recursos libres ahora
+  Resources capacity = 5;     // capacidad total
+  double cpu_load = 6;        // 0..1
+  uint64 lamport = 7;
+  string msg_id = 8;          // identificador único del reporte
+}
+
+message Assignment {
+  string saga_id = 1;
+  string origin_node = 2;
+  Resources resources = 3;
+  string state = 4;
+}
+
+message MetricsAck {
+  bool accepted = 1;
+  uint64 lamport = 2;
+  string leader_id = 3;       // coordinador que respondió
+  uint64 term = 4;            // término de la elección (Taller 1)
+  repeated Assignment active_assignments = 5;  // asignaciones vigentes de este agente
+}
+
+// -------------------------------------------------------------- asignación
+message AllocationRequest {
+  string request_id = 1;      // identificador único = id de la Saga (idempotencia)
+  string requester_id = 2;
+  int32 requester_node = 3;
+  Resources resources = 4;
+  string preferred_origin = 5;  // opcional: nodo origen deseado
+  int32 fail_at_step = 6;       // GANCHO DE PRUEBAS: 0 = sin fallo; 1..3 = falla ese paso
+  uint64 lamport = 7;
+}
+
+message AllocationReply {
+  string saga_id = 1;
+  string state = 2;           // COMPLETADA | COMPENSADA | RECHAZADA | FALLIDA | EN_CURSO
+  string origin_node = 3;
+  string detail = 4;
+  uint64 lamport = 5;
+  repeated string steps = 6;  // traza legible de los pasos
+}
+
+service Coordinator {
+  rpc ReportMetrics(MetricsReport) returns (MetricsAck);
+  rpc RequestAllocation(AllocationRequest) returns (AllocationReply);
+}
+
+// -------------------------------------------------- pasos de la Saga (agente)
+message ReserveRequest {
+  string saga_id = 1;
+  Resources resources = 2;
+  uint64 lamport = 3;
+}
+message ReserveReply {
+  bool ok = 1;
+  string detail = 2;
+  uint64 lamport = 3;
+}
+message SagaRef {
+  string saga_id = 1;
+  uint64 lamport = 2;
+}
+message Ack {
+  bool ok = 1;
+  string detail = 2;
+  uint64 lamport = 3;
+}
+
+service AgentControl {
+  rpc Reserve(ReserveRequest) returns (ReserveReply);  // paso 1
+  rpc Release(SagaRef) returns (Ack);                  // compensación del paso 1
+  rpc Commit(SagaRef) returns (Ack);                   // paso 3: la reserva pasa a asignación
+}

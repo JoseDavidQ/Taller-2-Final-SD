@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/taller2/event.schema.json",
+  "title": "Evento del sistema (Taller 2, entregable E2)",
+  "description": "Sobre común de todos los mensajes que viajan por RabbitMQ. El consumidor descarta duplicados por msg_id y ordena por (lamport, node_id).",
+  "type": "object",
+  "required": ["msg_id", "type", "node_id", "lamport", "ts", "payload"],
+  "additionalProperties": false,
+  "properties": {
+    "msg_id": {"type": "string", "description": "UUID v4 único por mensaje; clave de idempotencia"},
+    "type": {
+      "type": "string",
+      "enum": ["metrics.sample", "allocation.request", "allocation.result",
+               "failover.node_down", "failover.node_up", "failover.leader_changed"]
+    },
+    "node_id": {"type": "integer", "description": "Identificador numérico del nodo emisor; desempata el orden"},
+    "lamport": {"type": "integer", "minimum": 1, "description": "Reloj de Lamport del emisor al publicar"},
+    "ts": {"type": "string", "format": "date-time", "description": "Hora UTC (solo informativa; el orden lo da Lamport)"},
+    "payload": {"type": "object"}
+  },
+  "$defs": {
+    "resources": {
+      "type": "object",
+      "required": ["cpu", "mem_mb", "bw_mbps"],
+      "properties": {
+        "cpu": {"type": "integer", "minimum": 0},
+        "mem_mb": {"type": "integer", "minimum": 0},
+        "bw_mbps": {"type": "integer", "minimum": 0}
+      }
+    }
+  },
+  "x-colas": {
+    "metrics": {"binding": "metrics.#", "consume": "coordinador (ordenado por Lamport)", "tipos": ["metrics.sample"]},
+    "allocations": {"binding": "allocation.request.#", "consume": "coordinador", "tipos": ["allocation.request"]},
+    "failover": {"binding": "failover.#", "consume": "coordinador", "tipos": ["failover.node_down", "failover.node_up", "failover.leader_changed"]},
+    "agent.<id>.notify": {"binding": "allocation.result.<id>", "consume": "agente <id>", "tipos": ["allocation.result"]}
+  },
+  "x-payloads": {
+    "metrics.sample": {"agent_id": "string", "address": "string", "free": "resources", "capacity": "resources", "cpu_load": "number"},
+    "allocation.request": {"request_id": "string", "requester_id": "string", "resources": "resources", "preferred_origin": "string?", "fail_at_step": "integer?"},
+    "allocation.result": {"saga_id": "string", "state": "COMPLETADA|COMPENSADA|RECHAZADA|FALLIDA", "origin_node": "string", "detail": "string"},
+    "failover.node_down": {"agent_id": "string", "last_seen_s": "number"},
+    "failover.node_up": {"agent_id": "string"},
+    "failover.leader_changed": {"leader_id": "integer", "term": "integer"}
+  }
+}
