@@ -5,8 +5,8 @@ Usa las mismas 3 VM del Taller 1 (Debian 13; nodo 3 = 3 GB). Orden:
 ## 0. Encender las VM y conectarse (desde tu PC)
 
 ```powershell
-gcloud compute instances start taller1-nodo1 taller1-nodo2 taller1-nodo3 --zone=us-central1-a --project=goia-back-prod --account=Aowner@tryvarx.com
-gcloud compute instances list --filter="labels.proyecto=taller1" --project=goia-back-prod --account=Aowner@tryvarx.com
+gcloud compute instances start taller1-nodo1 taller1-nodo2 taller1-nodo3 --zone=us-central1-a --project=<PROYECTO> --account=<CUENTA>
+gcloud compute instances list --filter="labels.proyecto=taller1" --project=<PROYECTO> --account=<CUENTA>
 ssh -i $HOME\.ssh\taller1 taller@IP_EXTERNA_NUEVA
 ```
 
@@ -96,5 +96,5 @@ $C stop coordinator        # en la VM del líder; los agentes se redirigen al nu
 ## 6. Al terminar
 
 ```powershell
-gcloud compute instances stop taller1-nodo1 taller1-nodo2 taller1-nodo3 --zone=us-central1-a --project=goia-back-prod --account=Aowner@tryvarx.com
+gcloud compute instances stop taller1-nodo1 taller1-nodo2 taller1-nodo3 --zone=us-central1-a --project=<PROYECTO> --account=<CUENTA>
 ```
